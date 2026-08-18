@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_lecture1_baseball",
+  "source_file": "Lecture 1.sas",
+  "source_blob_sha": "db61589f0527ef3a3cdd2f5f5931cea7b734d422",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Lecture 1 exercise script: PROC PRINT/MEANS/SORT/CONTENTS/FREQ over sashelp.baseball plus small inline-datalines examples. Self-contained (no external libname). Fixed one bug: proc print ... by team; ran without a prior sort by team (dataset had only been sorted by natbat) -- inserted a proc sort by team immediately before that BY-group PRINT (the original later re-sorts by team anyway for the /*9*/ step, so this just moves the needed sort earlier). Also pinned proc contents to data=baseball_2 (was a bare global contents call) for deterministic output. No PROC options or data values changed."
+}

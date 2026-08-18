@@ -1,0 +1,6 @@
+   Pearson Correlation Coefficients, N = 100
+          Prob > |r| under H0: Rho=0
+            MPG_CITY  MPG_HIGHWAY
+--------  --------  --------
+MSRP      -0.47453  -0.48689
+            <.0001    <.0001

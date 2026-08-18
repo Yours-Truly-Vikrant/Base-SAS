@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_lecture2_univariate",
+  "source_file": "Lecture 2.sas",
+  "source_blob_sha": "0ff5f4cebcceae7953482c91e6ac9cb19dc72b42",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Lecture 2 exercise script: PROC UNIVARIATE with several option combinations (normal, plot, plots, cibasic) over sashelp.baseball, plus a small inline Blood dataset PRINT. Self-contained. Fixed one bug: the original 'data baseball_1; SET sashelp.baseball; proc print data=baseball_1;' ran two steps back-to-back with no run; between the DATA step and the PROC step -- inserted the missing run; so the DATA step closes before PROC PRINT starts. Dropped the final incomplete block (histogram/normal(colo) with no closing paren, no semicolon, no run -- an unfinished edit in the original with no way to guess the intended syntax)."
+}

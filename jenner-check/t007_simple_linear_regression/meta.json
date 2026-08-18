@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_simple_linear_regression",
+  "source_file": "Simple Linear Regression using book example.sas",
+  "source_blob_sha": "9b74d68b82c65a94e5f7ceffcfb5a51b28cca0de",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Textbook-example script: PROC REG (simple linear regression of test scores on homework scores) over inline DATALINES. Fixed one encoding issue: the title statement used Unicode curly quotes (U+2018/U+2019) around the title text instead of straight ASCII quotes, which are not valid SAS string delimiters -- replaced with straight single quotes. No data values or model logic changed."
+}

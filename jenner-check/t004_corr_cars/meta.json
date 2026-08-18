@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_corr_cars",
+  "source_file": "Correlation Analysis for assignment.sas",
+  "source_blob_sha": "f6ce45d03e8d6dec86c9c80ae90239f957ca80bf",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Assignment script: PROC CORR (Pearson, scatter plots) between MSRP and MPG_City/MPG_Highway on sashelp.cars. Already fully self-contained (uses the shipped sashelp.cars sample data) -- no edits needed."
+}
