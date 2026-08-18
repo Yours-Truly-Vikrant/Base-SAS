@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_ttest_heart",
+  "source_file": "T-Test for assignment.sas",
+  "source_blob_sha": "3bd04b1c4c4546899c75e308781ccf9f5d91ceb3",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Assignment script: normality testing (PROC UNIVARIATE) and a two-sample t-test (PROC TTEST) on Cholesterol by Sex, on the public sashelp.heart teaching dataset (Framingham-study-derived, distributed with SAS as a sample dataset, not real patient records). Already fully self-contained -- no edits needed."
+}

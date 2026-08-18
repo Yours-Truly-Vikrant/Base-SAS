@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_lecture3_formatted_input",
+  "source_file": "Lecture 3.sas",
+  "source_blob_sha": "409725752b2c883c0f26a44b853b84d3dd95964d",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Lecture 3 exercise script: a tour of formatted INPUT techniques (column input, @n pointer control, informats like 3.1, @@ / @ trailing operators) plus DO loops with OUTPUT, all against inline DATALINES. Fully self-contained. Added explicit run; and data= on a handful of proc print/proc contents calls that were left bare or missing a closing run; before the next data step (relying on SAS's implicit step-end is valid but the original had two truly dangling PROC PRINTs with no run; at all); added one closing PROC PRINT for the final data marks2 block, which had no output step in the original. No datalines or informat logic changed."
+}

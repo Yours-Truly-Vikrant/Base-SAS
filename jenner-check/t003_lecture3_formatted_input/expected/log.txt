@@ -1,0 +1,182 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA first
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote first (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA second
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote second (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA third
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote third (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=third
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: DATA fourth
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote fourth (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=fourth
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: DATA fifth
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote fifth (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA sixth
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote sixth (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA marks
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote marks (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA marks
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote marks (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA rtoc
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 9 rows from DATALINES.
+NOTE: Wrote rtoc (9 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 7 rows from DATALINES.
+NOTE: Wrote new (7 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA marksheet
+
+NOTE: Processing inline DATALINES (1 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote marksheet (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=marksheet
+
+NOTE: PROC PRINT completed: 4 observations printed, 4 variables
+NOTE: PROC CONTENTS data=marksheet
+
+NOTE: PROC CONTENTS completed: 4 observations, 4 variables
+NOTE: DATA corn
+
+NOTE: Processing inline DATALINES (2 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote corn (6 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoresheet
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote scoresheet (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA new1
+
+
+NOTE: Wrote new1 (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=new1
+
+NOTE: PROC PRINT completed: 10 observations printed, 2 variables
+NOTE: DATA seq
+
+
+NOTE: Wrote seq (5 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=seq
+
+NOTE: PROC PRINT completed: 5 observations printed, 2 variables
+NOTE: DATA seq2
+
+
+NOTE: Wrote seq2 (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=seq2
+
+NOTE: PROC PRINT completed: 5 observations printed, 1 variables
+NOTE: DATA seq2
+
+
+NOTE: Wrote seq2 (5 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=seq2
+
+NOTE: PROC PRINT completed: 5 observations printed, 1 variables
+NOTE: DATA marks2
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote marks2 (6 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=marks2
+
+NOTE: PROC PRINT completed: 6 observations printed, 3 variables

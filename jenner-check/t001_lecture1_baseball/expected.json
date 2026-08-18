@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-08-18T18:53:37.233552Z",
+  "_captured_run_id": "r_1cd7b12da220487892fa9321daec8d9e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote baseball (71 rows, 24 columns).",
+    "NOTE: PROC CONTENTS completed: 71 observations, 24 variables",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: PROC MEANS statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,164 @@
+                        Sex=Female
+
+                                      Variable:  CHOLESTEROL  (Serum cholesterol)
+
+                                                        Moments
+
+                            N                          18    Sum Weights                 18
+                            Mean               217.222222    Sum Observations          3910
+                            Std Deviation      28.0871659    Variance            788.888889
+                            Skewness           0.51903576    Kurtosis            -1.4898134
+                            Uncorrected SS         862750    Corrected SS        13411.1111
+                            Coeff Variation    12.9301531    Std Error Mean      6.62020849
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     217.22222     Std Deviation           28.08717
+                                 Median   203.50000     Variance               788.88889
+                                 Mode           .      Range                   80.00000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      185.000000
+1%          185.000000
+5%          185.000000
+10%         188.000000
+25% Q1      195.000000
+50% Median  203.500000
+75% Q3      245.000000
+90%         260.000000
+95%         265.000000
+99%         265.000000
+100% Max    265.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+185.000000        13  245.000000         2
+188.000000         6  250.000000         7
+190.000000        18  252.000000        17
+192.000000        10  260.000000         4
+195.000000         3  265.000000        11
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  32.81199    Pr > |t|    <.0001
+                                    Sign           M         9    Pr >= |M|   <.0001
+                                    Signed Rank    S      85.5    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.856501    Pr < W       0.0107
+                              Kolmogorov-Smirnov    D     0.223830    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.204074    Pr > W-Sq   >0.2500
+                              Anderson-Darling      A-Sq  1.105416    Pr > A-Sq    0.0050
+
+
+                        Sex=Male
+
+                                      Variable:  CHOLESTEROL  (Serum cholesterol)
+
+                                                        Moments
+
+                            N                          32    Sum Weights                 32
+                            Mean                 248.6875    Sum Observations          7958
+                            Std Deviation      35.8171319    Variance            1282.86694
+                            Skewness            0.3113689    Kurtosis             -1.525653
+                            Uncorrected SS        2018824    Corrected SS         39768.875
+                            Coeff Variation    14.4024657    Std Error Mean      6.33163421
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     248.68750     Std Deviation           35.81713
+                                 Median   236.00000     Variance               1282.86694
+                                 Mode     208.00000     Range                  112.00000
+
+     NOTE: The mode displayed is the smallest of 3 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min      198.000000
+1%          198.000000
+5%          208.000000
+10%         210.000000
+25% Q1      217.000000
+50% Median  236.000000
+75% Q3      283.500000
+90%         296.000000
+95%         305.000000
+99%         310.000000
+100% Max    310.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+198.000000         3  295.000000         9
+208.000000        11  296.000000        30
+208.000000        29  300.000000        16
+210.000000        22  305.000000        21
+212.000000        15  310.000000         4
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  39.27698    Pr > |t|    <.0001
+                                    Sign           M        16    Pr >= |M|   <.0001
+                                    Signed Rank    S       264    Pr >= |S|   <.0001
+
+
+                                                  Tests for Normality
+ 
+                              Test                  --Statistic---    ------p Value------
+
+                              Shapiro-Wilk          W     0.888873    Pr < W       0.0033
+                              Kolmogorov-Smirnov    D     0.186978    Pr > D      >0.1500
+                              Cramer-von Mises      W-Sq  0.249111    Pr > W-Sq    0.1897
+                              Anderson-Darling      A-Sq  1.429761    Pr > A-Sq    0.0009
+
+                     Variable:  Serum cholesterol                     
+
+Sex                N      Mean   Std Dev   Std Err   Minimum   Maximum
+----------  --------  --------  --------  --------  --------  --------
+Female            18  217.2222   28.0872    6.6202  185.0000  265.0000
+Male              32  248.6875   35.8171    6.3316  198.0000  310.0000
+Diff (1-2)            -31.4653                                        
+
+Sex         Lower CL Mean      Mean  Upper CL Mean  Lower CL Std Dev   Std Dev  Upper CL Std Dev
+----------  -------------  --------  -------------  ----------------  --------  ----------------
+Female           203.2548  217.2222       231.1896           21.0763   28.0872           42.1067
+Male             235.7740  248.6875       261.6010           28.7147   35.8171           47.6181
+Diff (1-2)       -51.1832  -31.4653       -11.7474           27.7574   33.2854           41.5834
+
+Method         Variances        DF   t Value  Pr > |t|
+-------------  ---------  --------  --------  --------
+Pooled         Equal            48     -3.21    0.0024
+Satterthwaite  Unequal        42.7     -3.43    0.0013
+
+   Equality of Variances    
+
+Method     F Value    Pr > F
+--------  --------  --------
+Folded F      1.63    0.2915
+

@@ -1,0 +1,784 @@
+
+  Obs           Severity   O   A  AB   B
+-----  -----------------  --  --  --  --
+    1  Moderate_Advanced   7   5   3  13
+    2  MInimal            27  32   8  18
+    3  Not_Present        55  50   7  24
+
+  Obs                  Name          Team  nAtBat  nHits  nHome  nRuns  nRBI  nBB  yrMajor  crAtBat  crHits  crHome  crRuns  crRBI  crBB  League  Division  Position  nOuts  nAssts  nError  Salary  Div     logSalary
+-----  --------------------  ------------  ------  -----  -----  -----  ----  ---  -------  -------  ------  ------  ------  -----  ----  ------  --------  --------  -----  ------  ------  ------  ---  ------------
+    1  Boggs, Wade           Boston           580    207      8    107    71  105        5     2778     868      32     407    322   417  AL      E         3B          121     267      19    1600  AE   7.3777589082
+    2  Mattingly, Don        New York         677    238     31    117   113   53        5     2223     737      93     349    401   171  AL      E         1B         1377     100       6    1975  AE   7.5883236773
+    3  Puckett, Kirby        Minnesota        680    223     31    119    96   34        3     1928     587      55     262    201    91  AL      W         CF          429       8       6     365  AW   5.8998973536
+    4  Gwynn, Tony           San Diego        642    211     14    107    59   52        5     2364     770      27     352    230   193  NL      W         RF          337      19       4     740  NW   6.6066501862
+    5  Ripken, Cal           Baltimore        627    177     25     98    81   70        6     3210     927     133     529    472   313  AL      E         SS          240     482      13    1350  AE   7.2078598714
+    6  Brett, George         Kansas City      441    128     16     70    73   56       14     6675    2095     209    1072   1050   695  AL      W         3B           97     218      16    1500  AW   7.3132203871
+    7  Carter, Gary          New York         490    125     24     81   105   62       13     6063    1646     271     847    999   680  NL      E         C           869      62       8  1925.8  NE   7.5630967448
+    8  Henderson, Rickey     New York         608    160     28    130    74   89        8     4071    1182     103     862    417   708  AL      E         LF          426       4       6    1670  AE   7.4205789054
+    9  Murray, Eddie         Baltimore        495    151     17     61    84   78       10     5624    1679     275     884   1015   709  AL      E         1B         1045      88      13    2460  AE   7.8079166289
+   10  Raines, Tim           Montreal         580    194      9     91    62   78        8     3872    1154      48     604    314   469  NL      E         LF          270       6       8    1500  NE   7.3132203871
+   11  Yount, Robin          Milwaukee        522    163      9     82    46   62       13     7037    2019     153    1043    827   535  AL      E         CF          352       9       2    1000  AE    6.907755279
+   12  Sandberg, Ryne        Chicago          627    178     14     68    76   46        6     3146     902      74     494    345   242  NL      E         2B          309     492       5     740  NE   6.6066501862
+   13  Hernandez, Keith      New York         551    171     13     94    83   94       13     6090    1840     128     969    900   814  NL      E         1B         1199     149       5    1800  NE   7.4955419439
+   14  Murphy, Dale          Atlanta          614    163     29     89    83   75       11     5017    1388     266     813    822   540  NL      W         CF          303       6       6    1900  NW   7.5496091652
+   15  Schmidt, Mike         Philadelphia     552    160     37     97   119   89       14     7287    2088     509    1272   1439  1167  NL      E         3B          113     293      20  2127.3  NE    7.662608849
+   16  Trammell, Alan        Detroit          574    159     21    107    75   59       10     4631    1300      90     702    504   332  AL      E         SS          238     445      22   517.1  AE   6.2482362794
+   17  Barfield, Jesse       Toronto          589    170     40    107   108   69        6     2325     634     128     371    376   238  AL      E         RF          368      20       3     550  AE   6.3099182782
+   18  Rose, Pete            Cincinnati       237     52      0     15    25   30       24    14053    4256     160    2165   1314  1566  NL      W         1B          523      43       6     750  NW   6.6200732065
+   19  Smith, Ozzie          St Louis         514    144      0     67    54   79        9     4739    1169      13     583    374   528  NL      E         SS          229     453      15    1940  NE   7.5704432521
+   20  Canseco, Jose         Oakland          600    144     33     85   117   65        2      696     180      38     101    130    69  AL      W         RF          319       4      14     165  AW   5.1059454739
+   21  Clemens, Roger        Boston             0      0      0      0     0    0        3        0       0       0       0      0     0  AL      E         P            31      64       3     350  AE   5.8579331545
+   22  Gooden, Dwight        New York           0      0      0      0     0    0        3        0       0       0       0      0     0  NL      E         P            14      40       3     425  NE   6.0520891689
+   23  Winfield, Dave        New York         565    148     24     90   104   77       14     7287    2083     305    1135   1234   791  AL      E         RF          292       9       5  1861.5  AE   7.5291378933
+   24  Rice, Jim             Boston           618    200     20     98   110   62       13     7127    2163     351    1249   1289   564  AL      E         LF          330      16       8  2412.5  AE   7.7884188332
+   25  Strawberry, Darryl    New York         475    123     27     76    93   72        4     1810     471     108     292    343   267  NL      E         RF          226      10       6     350  NE   5.8579331545
+   26  Dawson, Andre         Montreal         496    141     20     65    78   37       11     5628    1575     225     828    838   354  NL      E         CF          200      11       3    1500  NE   7.3132203871
+   27  Valenzuela, Fernando  Los Angeles        0      0      0      0     0    0        6        0       0       0       0      0     0  NL      W         P            13      33       2  1917.1  NW   7.5585689065
+   28  Clark, Jack           St Louis         232     55      9     34    23   45       12     4405    1213     194     702    774   625  NL      E         1B          596      32       5    1300  NE   7.1701195434
+   29  Coleman, Vince        St Louis         600    139      0     94    29   60        2     1236     316       1     201     58   110  NL      E         LF          300      12       9     160  NE   5.0751738152
+   30  Bass, Kevin           Houston          591    184     20     83    79   38        5     1689     462      40     219    195    82  NL      W         RF          303      12       5     300  NW   5.7037824747
+   31  Davis, Eric           Cincinnati       415    115     27     97    71   68        3      711     184      45     156    119    99  NL      W         CF          274       2       7     300  NW   5.7037824747
+   32  Joyner, Wally         California       593    172     22     82   100   57        1      593     172      22      82    100    57  AL      W         1B         1222     139      15     165  AW   5.1059454739
+   33  Mitchell, Kevin       New York         328     91     12     51    43   33        2      342      94      12      51     44    33  NL      E         SS          145      59      22     125  NE   4.8283137373
+   34  Brooks, Hubie         Montreal         306    104     14     50    58   25        7     2954     822      55     313    377   187  NL      E         SS          116     170      16     750  NE   6.6200732065
+   35  Baines, Harold        Chicago          570    169     21     72    88   38        7     3754    1077     140     492    589   263  AL      W         RF          295      10       8     950  AW   6.8564619846
+   36  Parker, Dave          Cincinnati       637    174     31     89   116   56       14     6727    1913     247     978   1093   495  NL      W         RF          278       9       9  1041.7  NW    6.948609273
+   37  McGee, Willie         St Louis         497    127      7     65    48   37        5     2703     806      32     379    311   138  NL      E         CF          325       9       3     700  NE    6.551080335
+   38  Jacoby, Brook         Cleveland        583    168     17     83    80   56        5     2136     605      57     289    266   178  AL      E         3B          109     292      25   612.5  AE   6.4175489424
+   39  Hrbek, Kent           Minnesota        550    147     29     85    91   71        6     2816     815     117     405    474   319  AL      W         1B         1218      92      10    1310  AW   7.1777824162
+   40  Bradley, Phil         Seattle          526    163     12     88    50   77        4     1846     566      38     298    164   254  AL      W         LF          264       9       1     750  AW   6.6200732065
+   41  Davis, Glenn          Houston          574    152     31     91   101   64        3     1130     298      54     153    176    97  NL      W         1B         1253     111      14     215  NW   5.3706380281
+   42  Parrish, Lance        Detroit          327     84     22     53    62   38       10     4273    1123     212     577    700   334  AL      E         C           483      42       6     800  AE   6.6846117277
+   43  Evans, Dwight         Boston           529    137     26     86    97   97       15     6661    1785     291    1082   1052   989  AL      E         RF          280      10       5   933.3  AE   6.8387266926
+   44  Baylor, Don           Boston           585    139     31     93    94   62       17     7546    1982     315    1141   1179   727  AL      E         DH            0       0       0     950  AE   6.8564619846
+   45  Sax, Steve            Los Angeles      633    210      6     91    56   59        6     3070     872      19     420    230   274  NL      W         2B          367     432      16      90  NW   4.4998096703
+   46  Bernazard, Tony       Cleveland        562    169     17     88    73   53        8     3181     841      61     450    342   333  AL      E         2B          303     363       9     530  AE   6.2728770065
+   47  Guerrero, Pedro       Los Angeles      174     61      5     31    25   22        9     3380    1018     128     501    516   336  NL      W         3B           54       5       5    1350  NW   7.2078598714
+   48  Lansford, Carney      Oakland          591    168     19     80    72   39        9     4478    1307     113     634    563   319  AL      W         3B           67     147       4    1200  AW   7.0900768358
+   49  Moseby, Lloyd         Toronto          589    149     21     89    86   64        7     3358     928     102     513    471   351  AL      E         CF          371       3       7     625  AE   6.4377516497
+   50  Horner, Bob           Atlanta          517    141     27     70    87   52        9     3571     994     169     497    555   337  NL      W         1B         1091      88      12  1433.3  NW   7.2677347569
+   51  Samuel, Juan          Philadelphia     591    157     16     90    78   26        4     2152     576      52     310    226    91  NL      E         2B          290     440      25     300  NE   5.7037824747
+   52  Hayes, Von            Philadelphia     610    186     19    107    98   74        6     2728     753      64     399    348   283  NL      E         1B         1182      82      14    1050  NE   6.9565454432
+   53  Pendleton, Terry      St Louis         578    138      1     56    59   34        3     1399     357       7     149    161    87  NL      E         3B          133     371      20     160  NE   5.0751738152
+   54  Lemon, Chet           Detroit          403    101     12     45    53   39       12     5765    1429     156     717    659   526  AL      E         CF          316       6       5     675  AE   6.5147126909
+   55  Davis, Mike           Oakland          489    131     19     77    55   34        7     2051     549      62     300    263   153  AL      W         RF          310       9       9     780  AW   6.6592939197
+   56  Downing, Brian        California       513    137     20     90    95   90       14     5201    1382     166     763    699   784  AL      W         LF          267       5       3     900  AW   6.8023947633
+   57  Bell, Buddy           Cincinnati       568    158     20     89    75   73       15     8068    2273     177    1045    993   732  NL      W         3B          105     290      10     775  NW   6.6528630294
+   58  James, Dion           Atlanta          387    110      0     32    30   32        4      618     149       3      66     49    50  NL      W         LF          200       3       4   112.5  NW   4.7229532216
+   59  Ashby, Alan           Houston          315     81      7     24    38   39       14     3449     835      69     350    414   375  NL      W         C           632      55       5     325  NW   5.7838251823
+   60  Thompson, Milt        Philadelphia     299     75      6     38    23   26        3      580     148       8      71     33    39  NL      E         CF          212       1       2     105  NE   4.6539603502
+   61  Herr, Tommy           St Louis         559    141      2     48    61   73        8     3162     874      16     421    349   346  NL      E         2B          352     414       9     925  NE   6.8297937375
+   62  Bell, George          Toronto          641    198     31    101   108   41        6     2129     610      92     297    319   117  AL      E         LF          269      17       7    1175  AE   7.0690234266
+   63  Tartabull, Danny      Seattle          511    138     25     76    96   61        3      592     152      28      87    110    63  AL      W         RF          157       7       8     150  AW   5.0106352941
+   64  McReynolds, Kevin     San Diego        560    161     26     89    96   49        4     1789     470      65     233    260   155  NL      W         CF          332       9       7     625  NW   6.4377516497
+   65  Daniels, Kal          Cincinnati       181     58      6     34    23   22        1      181      58       6      34     23    22  NL      W         LF           88       0       2    86.5  NW   4.4601444139
+   66  Diaz, Bo              Cincinnati       474    129     10     50    56   40       10     2331     604      61     246    327   166  NL      W         C           732      39       9     750  NW   6.6200732065
+   67  Dempsey, Rick         Baltimore        327     68     13     42    29   45       18     3949     939      78     438    380   466  AL      E         C           659      46       3     400  AE   5.9914645471
+   68  Brunansky, Tom        Minnesota        567    152     23     69    75   53        6     2765     686     120     369    384   321  AL      W         RF          315      10       7     940  AW   6.8458798753
+   69  Wilson, Mookie        New York         381    110      9     61    45   32        7     2854     775      30     451    249   168  NL      E         CF          228       7       5     800  NE   6.6846117277
+   70  Buckner, Bill         Boston           629    168     18     73   102   40       18     8424    2464     164    1008   1072   402  AL      E         1B         1067     157      14     777  AE   6.6554403504
+   71  Ray, Johnny           Pittsburgh       579    174      7     67    78   58        6     3053     880      32     366    337   218  NL      E         2B          279     479       5   657.5  NE   6.4884447641
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  NHITS  (Hits (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                      139.704225    Sum Observations         9919.000000
+Std Deviation              49.683684    Variance                 2468.468410
+Skewness                   -0.960692    Kurtosis                    1.164890
+Uncorrected SS        1558519.000000    Corrected SS           172792.788732
+Coeff Variation            35.563479    Std Error Mean              5.896368
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      139.704225  Std Deviation    49.683684
+Median    148.000000  Variance       2468.468410
+Mode        0.000000  Range           238.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%           52.000000
+10%          68.000000
+25% Q1      123.000000
+50% Median  148.000000
+75% Q3      169.000000
+90%         194.000000
+95%         210.000000
+99%         238.000000
+100% Max    238.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 0.000000        21  207.000000         1
+ 0.000000        22  210.000000        45
+ 0.000000        27  211.000000         4
+52.000000        18  223.000000         3
+55.000000        28  238.000000         2
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.69327    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                        Variable:  nAtBat  (Times at bat (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                      493.309859    Sum Observations        35025.000000
+Std Deviation             157.899479    Variance                24932.245473
+Skewness                   -1.642373    Kurtosis                    2.382209
+Uncorrected SS        19023435.000000    Corrected SS          1745257.183099
+Coeff Variation            32.008174    Std Error Mean             18.739221
+
+           Basic Statistical Measures            
+
+Location              Variability                
+--------  ----------  -------------  ------------
+Mean      493.309859  Std Deviation    157.899479
+Median    559.000000  Variance       24932.245473
+Mode        0.000000  Range            680.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%          174.000000
+10%         299.000000
+25% Q1      441.000000
+50% Median  559.000000
+75% Q3      591.000000
+90%         627.000000
+95%         641.000000
+99%         680.000000
+100% Max    680.000000
+
+           Extreme Observations           
+
+       Lowest               Highest
+     Value       Obs       Value       Obs
+----------  --------  ----------  --------
+  0.000000        21  637.000000        36
+  0.000000        22  641.000000        62
+  0.000000        27  642.000000         4
+174.000000        47  677.000000         2
+181.000000        65  680.000000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  26.32499    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  nRuns  (Runs scored (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                       73.577465    Sum Observations         5224.000000
+Std Deviation              28.453803    Variance                  809.618913
+Skewness                   -0.805153    Kurtosis                    0.413046
+Uncorrected SS         441042.000000    Corrected SS            56673.323944
+Coeff Variation            38.671899    Std Error Mean              3.376845
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      73.577465  Std Deviation   28.453803
+Median    82.000000  Variance       809.618913
+Mode      89.000000  Range          130.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 5.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%           15.000000
+10%          34.000000
+25% Q1       56.000000
+50% Median   82.000000
+75% Q3       91.000000
+90%         107.000000
+95%         107.000000
+99%         130.000000
+100% Max    130.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 0.000000        21  107.000000        17
+ 0.000000        22  107.000000        52
+ 0.000000        27  117.000000         2
+15.000000        18  119.000000         3
+24.000000        59  130.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.78882    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  nHits  (Hits (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                      139.704225    Sum Observations         9919.000000
+Std Deviation              49.683684    Variance                 2468.468410
+Skewness                   -0.960692    Kurtosis                    1.164890
+Uncorrected SS        1558519.000000    Corrected SS           172792.788732
+Coeff Variation            35.563479    Std Error Mean              5.896368
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      139.704225  Std Deviation    49.683684
+Median    148.000000  Variance       2468.468410
+Mode        0.000000  Range           238.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%           52.000000
+10%          68.000000
+25% Q1      123.000000
+50% Median  148.000000
+75% Q3      169.000000
+90%         194.000000
+95%         210.000000
+99%         238.000000
+100% Max    238.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 0.000000        21  207.000000         1
+ 0.000000        22  210.000000        45
+ 0.000000        27  211.000000         4
+52.000000        18  223.000000         3
+55.000000        28  238.000000         2
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.930483106  0.000714161
+Kolmogorov-Smirnov  0.154353088  0.060753805
+Anderson-Darling    1.67356388    0.0001
+Cramer-von Mises    0.303632968  0.131919871
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.69327    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  nHits  (Hits (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                      139.704225    Sum Observations         9919.000000
+Std Deviation              49.683684    Variance                 2468.468410
+Skewness                   -0.960692    Kurtosis                    1.164890
+Uncorrected SS        1558519.000000    Corrected SS           172792.788732
+Coeff Variation            35.563479    Std Error Mean              5.896368
+
+           Basic Statistical Measures           
+
+Location              Variability               
+--------  ----------  -------------  -----------
+Mean      139.704225  Std Deviation    49.683684
+Median    148.000000  Variance       2468.468410
+Mode        0.000000  Range           238.000000
+
+     NOTE: The mode displayed is the smallest of 4 modes with a count of 3.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%           52.000000
+10%          68.000000
+25% Q1      123.000000
+50% Median  148.000000
+75% Q3      169.000000
+90%         194.000000
+95%         210.000000
+99%         238.000000
+100% Max    238.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 0.000000        21  207.000000         1
+ 0.000000        22  210.000000        45
+ 0.000000        27  211.000000         4
+52.000000        18  223.000000         3
+55.000000        28  238.000000         2
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  23.69327    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |000                    3  *
+                  1 |                       0  *
+                  2 |                       0  *
+                  3 |                       0  *
+                  4 |                       0  *
+                  5 |258                    3   
+                  6 |18                     2   
+                  7 |5                      1   
+                  8 |14                     2   
+                  9 |1                      1   
+                 10 |14                     2   
+                 11 |005                    3   
+                 12 |35789                  5  |
+                 13 |1778899                7  |
+                 14 |11144789               8  +
+                 15 |122789                 6  +
+                 16 |00133388899           11  |
+                 17 |0124478                7   
+                 18 |46                     2   
+                 19 |48                     2   
+                 20 |07                     2   
+                 21 |01                     2   
+                 22 |3                      1   
+                 23 |8                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 10
+
+
+
+                      Schematic Plots
+        Variable=Hits (1986)
+           |     +-----+
+           |     |     |
+        55-----*-----238   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+       238+                                           ++++  *
+          |                                        +++* *
+          |                                    +*****
+          |                                ++****
+          |                           *******
+          |                     ******++
+          |                  ****+++
+          |                ***++
+          |              +*++
+          |          +++**
+          |       ++****
+          |   ++++
+          |+++
+         0+ *   * *
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  nRuns  (Runs scored (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                       73.577465    Sum Observations         5224.000000
+Std Deviation              28.453803    Variance                  809.618913
+Skewness                   -0.805153    Kurtosis                    0.413046
+Uncorrected SS         441042.000000    Corrected SS            56673.323944
+Coeff Variation            38.671899    Std Error Mean              3.376845
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      73.577465  Std Deviation   28.453803
+Median    82.000000  Variance       809.618913
+Mode      89.000000  Range          130.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 5.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%           15.000000
+10%          34.000000
+25% Q1       56.000000
+50% Median   82.000000
+75% Q3       91.000000
+90%         107.000000
+95%         107.000000
+99%         130.000000
+100% Max    130.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 0.000000        21  107.000000        17
+ 0.000000        22  107.000000        52
+ 0.000000        27  117.000000         2
+15.000000        18  119.000000         3
+24.000000        59  130.000000         8
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.94237981  0.002714876
+Kolmogorov-Smirnov  0.124500884  0.203345204
+Anderson-Darling    1.452171196    0.0001
+Cramer-von Mises    0.261013728  0.174866872
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.78882    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  nRuns  (Runs scored (1986))
+
+                                                        Moments
+
+N                                 71    Sum Weights                       71
+Mean                       73.577465    Sum Observations         5224.000000
+Std Deviation              28.453803    Variance                  809.618913
+Skewness                   -0.805153    Kurtosis                    0.413046
+Uncorrected SS         441042.000000    Corrected SS            56673.323944
+Coeff Variation            38.671899    Std Error Mean              3.376845
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      73.577465  Std Deviation   28.453803
+Median    82.000000  Variance       809.618913
+Mode      89.000000  Range          130.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 5.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min        0.000000
+1%            0.000000
+5%           15.000000
+10%          34.000000
+25% Q1       56.000000
+50% Median   82.000000
+75% Q3       91.000000
+90%         107.000000
+95%         107.000000
+99%         130.000000
+100% Max    130.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+ 0.000000        21  107.000000        17
+ 0.000000        22  107.000000        52
+ 0.000000        27  117.000000         2
+15.000000        18  119.000000         3
+24.000000        59  130.000000         8
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.78882    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+
+
+                    Stem Leaf                     #  Boxplot
+                  0 |000                    3  *
+                  1 |                       0  *
+                  2 |                       0  *
+                  3 |                       0   
+                  4 |                       0   
+                  5 |                       0   
+                  6 |                       0   
+                  7 |                       0   
+                  8 |                       0   
+                  9 |                       0   
+                 10 |                       0   
+                 11 |                       0   
+                 12 |                       0   
+                 13 |                       0   
+                 14 |                       0   
+                 15 |0                      1   
+                 16 |                       0   
+                 17 |                       0   
+                 18 |                       0   
+                 19 |                       0   
+                 20 |                       0   
+                 21 |                       0   
+                 22 |                       0   
+                 23 |                       0   
+                 24 |0                      1   
+                 25 |                       0   
+                 26 |                       0   
+                 27 |                       0   
+                 28 |                       0   
+                 29 |                       0   
+                 30 |                       0   
+                 31 |0                      1   
+                 32 |0                      1   
+                 33 |                       0   
+                 34 |00                     2   
+                 35 |                       0   
+                 36 |                       0   
+                 37 |                       0   
+                 38 |0                      1   
+                 39 |                       0   
+                 40 |                       0   
+                 41 |                       0   
+                 42 |0                      1   
+                 43 |                       0   
+                 44 |                       0   
+                 45 |0                      1   
+                 46 |                       0   
+                 47 |                       0   
+                 48 |0                      1   
+                 49 |                       0   
+                 50 |00                     2   
+                 51 |0                      1   
+                 52 |                       0   
+                 53 |0                      1   
+                 54 |                       0   
+                 55 |                       0   
+                 56 |0                      1  |
+                 57 |                       0  |
+                 58 |                       0  |
+                 59 |                       0  |
+                 60 |                       0  |
+                 61 |00                     2  |
+                 62 |                       0  |
+                 63 |                       0  |
+                 64 |                       0  |
+                 65 |00                     2  |
+                 66 |                       0  |
+                 67 |00                     2  |
+                 68 |0                      1  |
+                 69 |0                      1  |
+                 70 |00                     2  |
+                 71 |                       0  |
+                 72 |0                      1  |
+                 73 |0                      1  |
+                 74 |                       0  |
+                 75 |                       0  |
+                 76 |00                     2  |
+                 77 |0                      1  |
+                 78 |                       0  |
+                 79 |                       0  |
+                 80 |0                      1  |
+                 81 |0                      1  +
+                 82 |00                     2  +
+                 83 |00                     2  |
+                 84 |                       0  |
+                 85 |00                     2  |
+                 86 |0                      1  |
+                 87 |                       0  |
+                 88 |00                     2  |
+                 89 |00000                  5  |
+                 90 |000                    3  |
+                 91 |000                    3   
+                 92 |                       0   
+                 93 |0                      1   
+                 94 |00                     2   
+                 95 |                       0   
+                 96 |                       0   
+                 97 |00                     2   
+                 98 |00                     2   
+                 99 |                       0   
+                100 |                       0   
+                101 |0                      1   
+                102 |                       0   
+                103 |                       0   
+                104 |                       0   
+                105 |                       0   
+                106 |                       0   
+                107 |00000                  5   
+                108 |                       0   
+                109 |                       0   
+                110 |                       0   
+                111 |                       0   
+                112 |                       0   
+                113 |                       0   
+                114 |                       0   
+                115 |                       0   
+                116 |                       0   
+                117 |0                      1   
+                118 |                       0   
+                119 |0                      1   
+                120 |                       0   
+                121 |                       0   
+                122 |                       0   
+                123 |                       0   
+                124 |                       0   
+                125 |                       0   
+                126 |                       0   
+                127 |                       0   
+                128 |                       0   
+                129 |                       0   
+                130 |0                      1   
+                     ----+----+----+----+
+               Multiply Stem.Leaf by 1
+
+
+
+                      Schematic Plots
+        Variable=Runs scored (1986)
+           |     +-----+
+           |     |     |
+        15-----*-----130   (box plot)
+           |     |     |
+           |     +-----+
+
+
+
+                         Normal Probability Plot
+       130+                                            +++  *
+          |                                        +++* *
+          |                                     *****
+          |                                 +****
+          |                          *********
+          |                       ****+++
+          |                   *****++
+          |                  **++
+          |               ****
+          |            ++**
+          |        +++***
+          |     +++ **
+          | ++++
+         0++*   * *
+           +----+----+----+----+----+----+----+----+----+----+
+               -2        -1         0        +1        +2
+
+                                                The UNIVARIATE Procedure
+                                         Variable:  nRuns  (Runs scored (1986))
+
+                                                        Moments
+
+                            N                          71    Sum Weights                 71
+                            Mean               73.5774648    Sum Observations          5224
+                            Std Deviation      28.4538031    Variance            809.618913
+                            Skewness            -0.805153    Kurtosis            0.41304594
+                            Uncorrected SS         441042    Corrected SS        56673.3239
+                            Coeff Variation    38.6718994    Std Error Mean      3.37684517
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     73.57746     Std Deviation           28.45380
+                                 Median   82.00000     Variance               809.61891
+                                 Mode     89.00000     Range                  130.00000
+                                                       Interquartile Range     35.00000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 5.
+
+
+                                      Basic Confidence Limits Assuming Normality
+ 
+                                 Parameter          Estimate     95% Confidence Limits
+
+                                 Mean               73.57746      66.84256    80.31237
+                                 Std Deviation      28.45380      24.42162    34.09324
+                                 Variance          809.61891     596.41575  1162.34935
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  21.78882    Pr > |t|    <.0001
+                                    Sign           M        34    Pr >= |M|   <.0001
+                                    Signed Rank    S      1173    Pr >= |S|   <.0001
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_series_plot_stocks",
+  "source_file": "Series plot for assignment.sas",
+  "source_blob_sha": "85dae7826c9a18ea07ff2aaf7519e2e10ba27fb7",
+  "source_commit": "196f4076a73408f6a16535506680c905ae13bc30",
+  "notes": "Assignment script: PROC SGPLOT series plot of stock closing price over time, grouped by ticker, on sashelp.stocks. Already fully self-contained -- no edits needed."
+}
